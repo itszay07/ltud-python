@@ -1,0 +1,21 @@
+# viết hình vuông 4x4
+print("****")
+print("****")
+print("****")
+print("****")
+print()
+#tam giác vuông 
+print()
+print("*")
+print("**")
+print("***")
+print("****")
+print()
+# tạo chữ PY
+print("******")
+print("*    *")
+print("*    *")
+print("******")
+print("*")
+print("*")
+print("*", end=" ")
