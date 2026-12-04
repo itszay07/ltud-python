@@ -1,0 +1,10 @@
+ten = input("Họ tên: ")
+# tuoi = input("Tuổi: ")
+# chieu_cao = input("Chiều cao (m): ")
+#them tinh tuoi va đổi kiểu dữ liệu
+tuoi = int(input("Tuổi: "))
+chieu_cao = float(input("Chiều cao (m): "))
+print("Thông Tin của bạn",end="\n")
+print("Tuổi năm sau:", tuoi + 1)
+print(ten, tuoi, chieu_cao)
+# print(type(tuoi), type(chieu_cao))
