@@ -1,0 +1,6 @@
+tuoi_1 = int(input("Nhập tuổi thứ nhất: "))
+tuoi_2 = int(input("Nhập tuổi thứ hai: "))
+
+print(f"{tuoi_1} > {tuoi_2}  : {tuoi_1 > tuoi_2}")
+print(f"{tuoi_1} < {tuoi_2}  : {tuoi_1 < tuoi_2}")
+print(f"{tuoi_1} == {tuoi_2} : {tuoi_1 == tuoi_2}")
