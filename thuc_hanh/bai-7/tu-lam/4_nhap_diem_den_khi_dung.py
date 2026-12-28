@@ -1,15 +1,19 @@
-dem = 0
 tong = 0
+dem = 0
+
 while True:
-    diem = float(input())
+    diem = float(input("Nhập điểm (nhập -1 để dừng): "))
+
     if diem == -1:
         break
-    if diem < 0 or diem > 10:
-        continue
-    dem += 1
+
     tong += diem
-print(dem)
-if dem == 0:
-    print("Khong co")
+    dem += 1
+
+if dem > 0:
+    trung_binh = tong / dem
+    print("Số lượng điểm:", dem)
+    print("Tổng điểm:", tong)
+    print("Điểm trung bình:", round(trung_binh, 2))
 else:
-    print(f"{tong / dem:.2f}")
+    print("Chưa có điểm nào được nhập.")
